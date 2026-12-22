@@ -1,0 +1,6 @@
+{
+  "name": "موقعي الشخصي",
+  "description": "موقع شخصي ومعرض أعمال عربي أنيق قابل للتخصيص بالكامل لعرض السيرة الذاتية والمشاريع والخدمات ووسائل التواصل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
